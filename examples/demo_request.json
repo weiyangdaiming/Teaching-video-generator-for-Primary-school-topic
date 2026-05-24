@@ -1,0 +1,17 @@
+{
+  "grade": "小学三年级",
+  "subject": "数学",
+  "topic": "时分秒",
+  "knowledge_points": [
+    "认识秒",
+    "时间单位换算",
+    "简单经过时间计算"
+  ],
+  "num_slides": 12,
+  "style": "生动、适合小学生",
+  "voice_style": "温柔、自然、普通话",
+  "generate_exercises": true,
+  "generate_homework": true,
+  "language": "zh-CN"
+}
+
